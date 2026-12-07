@@ -1,7 +1,7 @@
 {
   "source": "luma-feed",
   "calendar": "https://luma.com/omarchy",
-  "refreshed": "2026-12-06",
+  "refreshed": "2026-12-07",
   "events": [
     {
       "id": "evt-YDyCEwwpiMzSFDB",
@@ -1635,7 +1635,7 @@
       "country": null,
       "online": null,
       "geo": { "lat": 25.079269652304554, "lon": 121.56809882865377 },
-      "hosts": ["Vivian Hu", "hydai"],
+      "hosts": ["Vivian Hu", "hydai", "Michael Yuan"],
       "cover": null
     },
     {
