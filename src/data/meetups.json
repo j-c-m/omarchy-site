@@ -1,7 +1,7 @@
 {
   "source": "luma-feed",
   "calendar": "https://luma.com/omarchy",
-  "refreshed": "2026-12-08",
+  "refreshed": "2026-12-09",
   "events": [
     {
       "id": "evt-YDyCEwwpiMzSFDB",
@@ -1681,6 +1681,21 @@
       "online": null,
       "geo": { "lat": 32.934014499999996, "lon": -96.95068950000001 },
       "hosts": ["Matt Gleason"],
+      "cover": null
+    },
+    {
+      "id": "evt-ZVgX3xGa7jAPy7m",
+      "title": "Omarchy NWA 003: What's New, Show & Tell, Tips and Tricks",
+      "url": "https://luma.com/cavpa1dz",
+      "start": "2027-02-09T23:30:00.000Z",
+      "end": "2027-02-10T01:00:00.000Z",
+      "timezone": null,
+      "address": "704 SE 5th St, Bentonville, AR 72712, USA",
+      "city": null,
+      "country": "USA",
+      "online": null,
+      "geo": { "lat": 36.3668749, "lon": -94.1998458 },
+      "hosts": ["Matt Guenther"],
       "cover": null
     }
   ]
