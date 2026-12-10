@@ -1,13 +1,13 @@
 {
- "version": "4.6.0",
+ "version": "4.6.1",
  "isos": {
   "x86_64": {
-   "url": "https://iso.omarchy.org/omarchy-4.6.0-x86.iso",
-   "sha256": "84fcde71310d0e121099653788a5e36f7d46658fcbfbb94fa7fbf4462f1b1c55"
+   "url": "https://iso.omarchy.org/omarchy-4.6.1-x86.iso",
+   "sha256": "9421056d1963885737e2748ccd8e4c64776a04c335588c8dd70c97b621d4a594"
   },
   "aarch64": {
-   "url": "https://iso.omarchy.org/omarchy-4.6.0-aarch64.iso",
-   "sha256": "c0a0414dc6f56cd7c2e05f7fac3eab8d60cfdb3282f2e184374417527e999272"
+   "url": "https://iso.omarchy.org/omarchy-4.6.1-aarch64.iso",
+   "sha256": "22a8bed537f8983c06c2ce262f73810ea6f382ffd48807b1df221e48e2f0c37d"
   }
  },
  "mac": {
