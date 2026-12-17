@@ -1,7 +1,7 @@
 {
   "source": "luma-feed",
   "calendar": "https://luma.com/omarchy",
-  "refreshed": "2026-12-16",
+  "refreshed": "2026-12-17",
   "events": [
     {
       "id": "evt-YDyCEwwpiMzSFDB",
@@ -11,10 +11,10 @@
       "end": "2026-08-26T00:30:00.000Z",
       "timezone": null,
       "address": null,
-      "city": "São Paulo",
-      "country": "BR",
+      "city": null,
+      "country": null,
       "online": null,
-      "geo": { "lat": -23.5506507, "lon": -46.6333824, "approximate": true },
+      "geo": null,
       "hosts": ["Promovaweb", "Luiz Eduardo Oliveira Fonseca"],
       "cover": null
     },
